@@ -1,10 +1,10 @@
-# 🌹 Rose of 117 Languages
+# 🌹 Love Rose 117
 
 **22,186 ways to say "I love you". One rose. Pure code.**
 
-A 3D rose where every petal, leaf and stem is made of text: "I love you" written 22,186 times in 117 languages, from Tamil and Hindi to Korean, Arabic and French. The words fly in from every direction, pack into a glowing bud, grow a stem, and bloom. Then the camera dives into the petals to read individual languages up close.
+A 3D rose where every petal, leaf, and stem is made of text: "I love you" written 22,186 times in 117 languages, from Tamil and Hindi to Korean, Arabic, and French. The words fly in from every direction, pack into a glowing bud, grow a stem, and bloom. Then the camera dives into the petals to read individual languages up close.
 
-![Rose of 117 Languages](docs/preview.jpg)
+![Love Rose 117](docs/preview.jpg)
 
 > *Love has no language, yet every language knows how to express it.*
 
@@ -15,33 +15,33 @@ A 3D rose where every petal, leaf and stem is made of text: "I love you" written
 | Phase | What you see |
 | --- | --- |
 | **bud** | Thousands of phrases stream in from space and pack into a hot-pink bud |
-| **stem** | A green stem, sepals and veined leaves grow word by word |
+| **stem** | A green stem, sepals, and veined leaves grow word by word |
 | **bloom** | The petals unfurl from outer to inner, then the camera glides across the petal text |
 | **read** | The camera zooms onto real words on the petals: Tamil, Hindi, Korean, Arabic, French |
 | **love** | Pull back to the full rose, then the quote fades in |
-| **explore** | Your turn: orbit, zoom and search any language |
+| **explore** | Your turn: orbit, zoom, and search any language |
 
-The page is laid out as a 9:16 reel (720×1280) with live counters, phase chips, a "now reading" language card and a terminal that logs every language as it lands.
+The page is laid out as a 9:16 reel (720×1280) with live counters, phase chips, a "now reading" language card, and a terminal that logs every language as it lands.
 
 ## 🧠 How it works
 
 - **Every visible element is an instanced text quad.** There's no rose model and no image. All 22,186 phrases are drawn in a few GPU draw calls.
 - A **4096×4096 glyph atlas** is generated on a canvas at startup, using Google Noto fonts so every script renders correctly.
 - **Custom GLSL shaders** morph each word from scattered → bud → bloom positions and orient it along the petal surface.
-- A **timeline** drives the camera path, the bloom progress and the UI, so it can be rendered frame by frame into a smooth video.
+- A **timeline** drives the camera path, the bloom progress, and the UI, so it can be rendered frame by frame into a smooth video.
 
 ## 🚀 Run it
 
 You need [Node.js](https://nodejs.org) 18 or newer and an internet connection (for the fonts).
 
 ```bash
-git clone https://github.com/RohitN22595/rose-of-117-languages.git
-cd rose-of-117-languages
+git clone [https://github.com/rmsvalue/love-rose-117.git](https://github.com/rmsvalue/love-rose-117.git)
+cd love-rose-117
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173. The rose fills the whole window. Add `?reel` to the URL to see the 9:16 reel layout instead.
+Open `http://localhost:5173`. The rose fills the whole window. Add `?reel` to the URL to see the 9:16 reel layout instead.
 
 ### 🎮 Explore it yourself
 
@@ -67,7 +67,7 @@ npm run stills         # → out/still_<t>.png  quick preview frames
 
 Each frame is rendered at an exact timestamp, so the video is smooth even on a slow machine.
 
-## 🛠 Make it yours
+## 🛠 Customization
 
 | Want to change… | Edit |
 | --- | --- |
@@ -91,18 +91,10 @@ render.mjs            frame-by-frame MP4 / PNG exporter
 
 ---
 
-## 👋 About us
-
-**CodeSmash** is a creative-coding project by **Rohit**: turning code into things you want to watch, share and rebuild yourself. We make visual experiments with Three.js, shaders and the web, then open-source them so anyone can learn from them and remix them.
-
-If you make something with this, tag us on Instagram [@codesmash.rohit](https://www.instagram.com/codesmash.rohit/). We'd love to see it.
-
-- Instagram: [@codesmash.rohit](https://www.instagram.com/codesmash.rohit/)
-- Website: [codesmash.in](https://codesmash.in)
-- GitHub: [@RohitN22595](https://github.com/RohitN22595)
-
-Made with ❤️ by **Rohit · CodeSmash**
-
 ## 📄 License
 
-[MIT](LICENSE): free to use, copy, modify and share, including commercially. Just keep the license notice.
+[MIT](LICENSE) — free to use, copy, modify, and share. See the `LICENSE` file for full details.
+
+---
+
+> **Note:** Originally based on [rose-of-117-languages](https://github.com/RohitN22595/rose-of-117-languages) by Rohit · CodeSmash ([codesmash.in](https://codesmash.in)).

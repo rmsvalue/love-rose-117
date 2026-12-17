@@ -1,8 +1,8 @@
 {
-  "name": "rose-of-117-languages",
+  "name": "love-rose-117",
   "private": true,
   "version": "1.0.0",
-  "description": "A 3D rose made of 22,186 \"I love you\" phrases in 117 languages, by CodeSmash.",
+  "description": "A 3D rose made of 22,186 \"I love you\" phrases in 117 languages, by rmsvalue.",
   "license": "MIT",
   "type": "module",
   "scripts": {
