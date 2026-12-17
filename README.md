@@ -4,7 +4,7 @@
 
 A 3D rose where every petal, leaf, and stem is made of text: "I love you" written 22,186 times in 117 languages, from Tamil and Hindi to Korean, Arabic, and French. The words fly in from every direction, pack into a glowing bud, grow a stem, and bloom. Then the camera dives into the petals to read individual languages up close.
 
-![Love Rose 117](docs/preview.jpg)
+![Love Rose 117](docs/preview.png)
 
 > *Love has no language, yet every language knows how to express it.*
 
